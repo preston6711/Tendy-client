@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "tendy",
+  "version": "${version}",
+  "name": "Tendy Client",
+  "description": "HUD, Spotify lyrics, sky colour and practice tools.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.tendy.client.TendyClient"] },
+  "mixins": ["tendy.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
